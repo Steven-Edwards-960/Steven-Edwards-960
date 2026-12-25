@@ -1,16 +1,27 @@
-## Hi there 👋
+# Yo, I'm Steven-Edwards-960 🧪
 
-<!--
-**Steven-Edwards-960/Steven-Edwards-960** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Embedded systems developer · SQL
 
-Here are some ideas to get you started:
+> I break things, then fix them. | Open-source maintainer | JavaScript & Node.js | notebooks 💻
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Things I build with
+
+- `Bash`
+- `Zig`
+- `TypeScript, React & Node.js`
+- `Go & PostgreSQL`
+- `Rust & WebAssembly`
+- `C#`
+
+### Currently
+
+- 🧪 Exploring APIs
+- 📍 Around San Diego
+- 🔨 Building a Rust rewrite of something
+
+### Quick intro
+
+- 💬 Ask me about distributed systems
+- 🗣️ Speaks Portuguese
+- 🔭 Currently building a self-hosted dashboard
+- 🌱 Learning Greek and Catalan
